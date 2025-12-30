@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Alex</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-overlay">
+            <h1>Welcome to My Portfolio</h1>
+            <p>I'm a passionate web developer creating beautiful and functional digital experiences</p>
+            <a href="#about" class="btn">Learn More About Me</a>
+        </div>
+    </header>
+
+    <section id="about" class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="blue-underline"></div>
+        <img src="images/moi.jpeg" alt="Alex" class="profile-img">
+        <div class="about-text">
+            <p>Hello! I'm Alex, a dedicated web developer with over 5 years of experience in creating responsive and user-friendly websites. My passion lies in turning complex problems into simple, beautiful designs.</p>
+            <p>I specialize in front-end development but also have experience with back-end technologies. I'm constantly learning and adapting to new technologies to stay at the forefront of web development.</p>
+        </div>
+    </section>
+
+    <section id="work" class="container bg-light">
+        <h2 class="section-title">My Work</h2>
+        <div class="blue-underline"></div>
+        <div class="projects-grid">
+            <article class="card">
+                <img src="images/projet1.jpg" alt="Projet 1">
+                <div class="card-content">
+                    <h3>E-commerce Platform</h3>
+                    <p>A fully responsive e-commerce website with product filtering and secure checkout.</p>
+                </div>
+            </article>
+            <article class="card">
+                <img src="images/projet2.jpg" alt="Projet 2">
+                <div class="card-content">
+                    <h3>Fitness Tracking App</h3>
+                    <p>A mobile application for tracking workouts, nutrition, and progress with intuitive UI.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="resume" class="container">
+        <h2 class="section-title">Resume</h2>
+        <div class="blue-underline"></div>
+        
+        <div class="resume-info">
+            <h3>Education</h3>
+            <ul>
+                <li>Bachelor of Science in Computer Science - University (2015-2019)</li>
+                <li>Web Development Bootcamp - Code Academy (2020)</li>
+            </ul>
+
+            <h3>Work Experience</h3>
+            <ul>
+                <li>Senior Frontend Developer - Tech Solutions (2021-Present)</li>
+                <li>Web Developer - Digital Agency (2019-2021)</li>
+            </ul>
+
+            <h3 class="skills-title">Skills</h3>
+            <table class="skills-table">
+                <thead>
+                    <tr><th>Skill</th><th>Proficiency</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>HTML/CSS</td><td>Expert</td></tr>
+                    <tr><td>JavaScript</td><td>Expert</td></tr>
+                    <tr><td>React</td><td>Advanced</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="contact" class="container bg-light">
+        <h2 class="section-title">Introduction Video</h2>
+        <div class="blue-underline"></div>
+        <video controls class="media-element">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        </video>
+        <p class="note">Note: This is a placeholder for a video introduction.</p>
+
+        <h2 class="section-title">Audio Introduction</h2>
+        <div class="blue-underline"></div>
+        <audio controls class="media-element">
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+        </audio>
+    </section>
+    <section id="contact" class="container bg-light">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="blue-underline"></div>
+
+    <form class="contact-form">
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Your Email">
+        </div>
+
+        <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+                <option value="general">General Inquiry</option>
+                <option value="project">Project Proposal</option>
+                <option value="job">Job Opportunity</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your Message"></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Send Message</button>
+    </form>
+</section>
+
+    <footer>
+        <p>&copy; 2024 Alex Portfolio - All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
